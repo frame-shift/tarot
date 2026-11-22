@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "15",
-    "single_name": "The Empress",
-    "spread": {
-      "card1": "13",
-      "card1_name": "The World",
-      "card2": "39",
-      "card2_name": "Four of Coins",
-      "card3": "67",
-      "card3_name": "Four of Wands"
-    }
-  },
-  "major": {
     "single": "12",
     "single_name": "Judgement",
     "spread": {
-      "card1": "11",
-      "card1_name": "The Magician",
-      "card2": "7",
-      "card2_name": "The Tower",
-      "card3": "13",
-      "card3_name": "The World"
+      "card1": "30",
+      "card1_name": "Nine of Cups",
+      "card2": "47",
+      "card2_name": "Knight of Coins",
+      "card3": "4",
+      "card3_name": "Death"
     }
   },
-  "last_updated": "2026-11-21T08:00:02.357Z"
+  "major": {
+    "single": "15",
+    "single_name": "The Empress",
+    "spread": {
+      "card1": "18",
+      "card1_name": "The Lovers",
+      "card2": "17",
+      "card2_name": "The Hierophant",
+      "card3": "21",
+      "card3_name": "The Hermit"
+    }
+  },
+  "last_updated": "2026-11-22T08:00:04.555Z"
 }
