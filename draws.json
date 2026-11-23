@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "12",
-    "single_name": "Judgement",
+    "single": "50",
+    "single_name": "Ten of Swords",
     "spread": {
-      "card1": "30",
-      "card1_name": "Nine of Cups",
-      "card2": "47",
-      "card2_name": "Knight of Coins",
-      "card3": "4",
-      "card3_name": "Death"
+      "card1": "57",
+      "card1_name": "Eight of Swords",
+      "card2": "76",
+      "card2_name": "Page of Wands",
+      "card3": "22",
+      "card3_name": "Ten of Cups"
     }
   },
   "major": {
-    "single": "15",
-    "single_name": "The Empress",
+    "single": "19",
+    "single_name": "The Chariot",
     "spread": {
-      "card1": "18",
-      "card1_name": "The Lovers",
-      "card2": "17",
-      "card2_name": "The Hierophant",
-      "card3": "21",
-      "card3_name": "The Hermit"
+      "card1": "11",
+      "card1_name": "The Magician",
+      "card2": "13",
+      "card2_name": "The World",
+      "card3": "0",
+      "card3_name": "The Fool"
     }
   },
-  "last_updated": "2026-11-22T08:00:04.555Z"
+  "last_updated": "2026-11-23T08:00:12.406Z"
 }
