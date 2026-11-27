@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "3",
-    "single_name": "The Hanged Man",
-    "spread": {
-      "card1": "59",
-      "card1_name": "Ace of Swords",
-      "card2": "43",
-      "card2_name": "Eight of Coins",
-      "card3": "62",
-      "card3_name": "Page of Swords"
-    }
-  },
-  "major": {
     "single": "19",
     "single_name": "The Chariot",
     "spread": {
       "card1": "14",
       "card1_name": "The High Priestess",
-      "card2": "8",
-      "card2_name": "The Star",
-      "card3": "16",
-      "card3_name": "The Emperor"
+      "card2": "40",
+      "card2_name": "Five of Coins",
+      "card3": "67",
+      "card3_name": "Four of Wands"
     }
   },
-  "last_updated": "2026-11-26T08:00:06.227Z"
+  "major": {
+    "single": "12",
+    "single_name": "Judgement",
+    "spread": {
+      "card1": "13",
+      "card1_name": "The World",
+      "card2": "0",
+      "card2_name": "The Fool",
+      "card3": "5",
+      "card3_name": "Temperance"
+    }
+  },
+  "last_updated": "2026-11-27T08:00:13.086Z"
 }
