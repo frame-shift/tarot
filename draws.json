@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "19",
-    "single_name": "The Chariot",
+    "single": "66",
+    "single_name": "Three of Wands",
     "spread": {
-      "card1": "14",
-      "card1_name": "The High Priestess",
-      "card2": "40",
-      "card2_name": "Five of Coins",
-      "card3": "67",
-      "card3_name": "Four of Wands"
+      "card1": "4",
+      "card1_name": "Death",
+      "card2": "74",
+      "card2_name": "King of Wands",
+      "card3": "49",
+      "card3_name": "Queen of Coins"
     }
   },
   "major": {
-    "single": "12",
-    "single_name": "Judgement",
+    "single": "5",
+    "single_name": "Temperance",
     "spread": {
-      "card1": "13",
-      "card1_name": "The World",
-      "card2": "0",
-      "card2_name": "The Fool",
-      "card3": "5",
-      "card3_name": "Temperance"
+      "card1": "18",
+      "card1_name": "The Lovers",
+      "card2": "5",
+      "card2_name": "Temperance",
+      "card3": "13",
+      "card3_name": "The World"
     }
   },
-  "last_updated": "2026-11-27T08:00:13.086Z"
+  "last_updated": "2026-11-28T08:00:03.823Z"
 }
