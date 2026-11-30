@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "2",
-    "single_name": "Justice",
+    "single": "29",
+    "single_name": "Eight of Cups",
     "spread": {
-      "card1": "34",
-      "card1_name": "Page of Cups",
-      "card2": "61",
-      "card2_name": "Knight of Swords",
-      "card3": "21",
-      "card3_name": "The Hermit"
-    }
-  },
-  "major": {
-    "single": "4",
-    "single_name": "Death",
-    "spread": {
-      "card1": "11",
-      "card1_name": "The Magician",
-      "card2": "17",
-      "card2_name": "The Hierophant",
+      "card1": "70",
+      "card1_name": "Seven of Wands",
+      "card2": "54",
+      "card2_name": "Five of Swords",
       "card3": "2",
       "card3_name": "Justice"
     }
   },
-  "last_updated": "2026-11-29T08:00:06.331Z"
+  "major": {
+    "single": "14",
+    "single_name": "The High Priestess",
+    "spread": {
+      "card1": "4",
+      "card1_name": "Death",
+      "card2": "8",
+      "card2_name": "The Star",
+      "card3": "0",
+      "card3_name": "The Fool"
+    }
+  },
+  "last_updated": "2026-11-30T08:00:10.899Z"
 }
