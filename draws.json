@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "13",
-    "single_name": "The World",
+    "single": "26",
+    "single_name": "Five of Cups",
     "spread": {
-      "card1": "21",
-      "card1_name": "The Hermit",
-      "card2": "17",
-      "card2_name": "The Hierophant",
-      "card3": "75",
-      "card3_name": "Knight of Wands"
+      "card1": "59",
+      "card1_name": "Ace of Swords",
+      "card2": "69",
+      "card2_name": "Six of Wands",
+      "card3": "32",
+      "card3_name": "King of Cups"
     }
   },
   "major": {
-    "single": "20",
-    "single_name": "Strength",
+    "single": "16",
+    "single_name": "The Emperor",
     "spread": {
-      "card1": "15",
-      "card1_name": "The Empress",
-      "card2": "16",
-      "card2_name": "The Emperor",
-      "card3": "20",
-      "card3_name": "Strength"
+      "card1": "12",
+      "card1_name": "Judgement",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "2",
+      "card3_name": "Justice"
     }
   },
-  "last_updated": "2026-12-02T08:00:12.057Z"
+  "last_updated": "2026-12-03T08:00:11.725Z"
 }
