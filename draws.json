@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "26",
-    "single_name": "Five of Cups",
+    "single": "1",
+    "single_name": "Wheel of Fortune",
     "spread": {
-      "card1": "59",
-      "card1_name": "Ace of Swords",
-      "card2": "69",
-      "card2_name": "Six of Wands",
-      "card3": "32",
-      "card3_name": "King of Cups"
+      "card1": "22",
+      "card1_name": "Ten of Cups",
+      "card2": "46",
+      "card2_name": "King of Coins",
+      "card3": "36",
+      "card3_name": "Ten of Coins"
     }
   },
   "major": {
-    "single": "16",
-    "single_name": "The Emperor",
+    "single": "1",
+    "single_name": "Wheel of Fortune",
     "spread": {
-      "card1": "12",
-      "card1_name": "Judgement",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "2",
-      "card3_name": "Justice"
+      "card1": "2",
+      "card1_name": "Justice",
+      "card2": "12",
+      "card2_name": "Judgement",
+      "card3": "18",
+      "card3_name": "The Lovers"
     }
   },
-  "last_updated": "2026-12-03T08:00:11.725Z"
+  "last_updated": "2026-12-04T08:00:11.298Z"
 }
