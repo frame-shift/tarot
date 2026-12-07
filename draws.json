@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "77",
-    "single_name": "Queen of Wands",
+    "single": "62",
+    "single_name": "Page of Swords",
     "spread": {
-      "card1": "25",
-      "card1_name": "Four of Cups",
-      "card2": "65",
-      "card2_name": "Two of Wands",
-      "card3": "0",
-      "card3_name": "The Fool"
+      "card1": "67",
+      "card1_name": "Four of Wands",
+      "card2": "57",
+      "card2_name": "Eight of Swords",
+      "card3": "49",
+      "card3_name": "Queen of Coins"
     }
   },
   "major": {
-    "single": "1",
-    "single_name": "Wheel of Fortune",
+    "single": "9",
+    "single_name": "The Moon",
     "spread": {
-      "card1": "17",
-      "card1_name": "The Hierophant",
-      "card2": "2",
-      "card2_name": "Justice",
-      "card3": "3",
-      "card3_name": "The Hanged Man"
+      "card1": "21",
+      "card1_name": "The Hermit",
+      "card2": "10",
+      "card2_name": "The Sun",
+      "card3": "8",
+      "card3_name": "The Star"
     }
   },
-  "last_updated": "2026-12-06T08:00:01.525Z"
+  "last_updated": "2026-12-07T08:00:11.947Z"
 }
