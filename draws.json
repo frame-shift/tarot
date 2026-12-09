@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "58",
-    "single_name": "Nine of Swords",
+    "single": "17",
+    "single_name": "The Hierophant",
     "spread": {
-      "card1": "61",
-      "card1_name": "Knight of Swords",
-      "card2": "29",
-      "card2_name": "Eight of Cups",
-      "card3": "42",
-      "card3_name": "Seven of Coins"
+      "card1": "76",
+      "card1_name": "Page of Wands",
+      "card2": "71",
+      "card2_name": "Eight of Wands",
+      "card3": "20",
+      "card3_name": "Strength"
     }
   },
   "major": {
-    "single": "6",
-    "single_name": "The Devil",
+    "single": "11",
+    "single_name": "The Magician",
     "spread": {
-      "card1": "9",
-      "card1_name": "The Moon",
-      "card2": "14",
-      "card2_name": "The High Priestess",
-      "card3": "4",
-      "card3_name": "Death"
+      "card1": "15",
+      "card1_name": "The Empress",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "19",
+      "card3_name": "The Chariot"
     }
   },
-  "last_updated": "2026-12-08T08:00:09.084Z"
+  "last_updated": "2026-12-09T08:00:13.228Z"
 }
