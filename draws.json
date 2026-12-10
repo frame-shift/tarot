@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "17",
-    "single_name": "The Hierophant",
+    "single": "25",
+    "single_name": "Four of Cups",
     "spread": {
-      "card1": "76",
-      "card1_name": "Page of Wands",
-      "card2": "71",
-      "card2_name": "Eight of Wands",
-      "card3": "20",
-      "card3_name": "Strength"
+      "card1": "47",
+      "card1_name": "Knight of Coins",
+      "card2": "10",
+      "card2_name": "The Sun",
+      "card3": "58",
+      "card3_name": "Nine of Swords"
     }
   },
   "major": {
-    "single": "11",
-    "single_name": "The Magician",
+    "single": "19",
+    "single_name": "The Chariot",
     "spread": {
-      "card1": "15",
-      "card1_name": "The Empress",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "19",
-      "card3_name": "The Chariot"
+      "card1": "3",
+      "card1_name": "The Hanged Man",
+      "card2": "12",
+      "card2_name": "Judgement",
+      "card3": "14",
+      "card3_name": "The High Priestess"
     }
   },
-  "last_updated": "2026-12-09T08:00:13.228Z"
+  "last_updated": "2026-12-10T08:00:10.360Z"
 }
