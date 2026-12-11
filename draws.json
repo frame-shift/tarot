@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "25",
-    "single_name": "Four of Cups",
-    "spread": {
-      "card1": "47",
-      "card1_name": "Knight of Coins",
-      "card2": "10",
-      "card2_name": "The Sun",
-      "card3": "58",
-      "card3_name": "Nine of Swords"
-    }
-  },
-  "major": {
     "single": "19",
     "single_name": "The Chariot",
     "spread": {
-      "card1": "3",
-      "card1_name": "The Hanged Man",
-      "card2": "12",
-      "card2_name": "Judgement",
-      "card3": "14",
-      "card3_name": "The High Priestess"
+      "card1": "7",
+      "card1_name": "The Tower",
+      "card2": "37",
+      "card2_name": "Two of Coins",
+      "card3": "28",
+      "card3_name": "Seven of Cups"
     }
   },
-  "last_updated": "2026-12-10T08:00:10.360Z"
+  "major": {
+    "single": "21",
+    "single_name": "The Hermit",
+    "spread": {
+      "card1": "6",
+      "card1_name": "The Devil",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "20",
+      "card3_name": "Strength"
+    }
+  },
+  "last_updated": "2026-12-11T08:00:05.682Z"
 }
