@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "19",
-    "single_name": "The Chariot",
+    "single": "67",
+    "single_name": "Four of Wands",
     "spread": {
-      "card1": "7",
-      "card1_name": "The Tower",
-      "card2": "37",
-      "card2_name": "Two of Coins",
-      "card3": "28",
-      "card3_name": "Seven of Cups"
+      "card1": "40",
+      "card1_name": "Five of Coins",
+      "card2": "77",
+      "card2_name": "Queen of Wands",
+      "card3": "19",
+      "card3_name": "The Chariot"
     }
   },
   "major": {
-    "single": "21",
-    "single_name": "The Hermit",
+    "single": "11",
+    "single_name": "The Magician",
     "spread": {
-      "card1": "6",
-      "card1_name": "The Devil",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "20",
-      "card3_name": "Strength"
+      "card1": "17",
+      "card1_name": "The Hierophant",
+      "card2": "12",
+      "card2_name": "Judgement",
+      "card3": "1",
+      "card3_name": "Wheel of Fortune"
     }
   },
-  "last_updated": "2026-12-11T08:00:05.682Z"
+  "last_updated": "2026-12-12T08:00:04.296Z"
 }
