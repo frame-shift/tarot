@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "67",
-    "single_name": "Four of Wands",
+    "single": "20",
+    "single_name": "Strength",
     "spread": {
-      "card1": "40",
-      "card1_name": "Five of Coins",
-      "card2": "77",
-      "card2_name": "Queen of Wands",
-      "card3": "19",
-      "card3_name": "The Chariot"
-    }
-  },
-  "major": {
-    "single": "11",
-    "single_name": "The Magician",
-    "spread": {
-      "card1": "17",
-      "card1_name": "The Hierophant",
-      "card2": "12",
-      "card2_name": "Judgement",
+      "card1": "43",
+      "card1_name": "Eight of Coins",
+      "card2": "72",
+      "card2_name": "Nine of Wands",
       "card3": "1",
       "card3_name": "Wheel of Fortune"
     }
   },
-  "last_updated": "2026-12-12T08:00:04.296Z"
+  "major": {
+    "single": "18",
+    "single_name": "The Lovers",
+    "spread": {
+      "card1": "5",
+      "card1_name": "Temperance",
+      "card2": "0",
+      "card2_name": "The Fool",
+      "card3": "2",
+      "card3_name": "Justice"
+    }
+  },
+  "last_updated": "2026-12-13T08:00:02.428Z"
 }
