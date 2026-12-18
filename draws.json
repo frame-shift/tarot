@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "29",
-    "single_name": "Eight of Cups",
+    "single": "57",
+    "single_name": "Eight of Swords",
     "spread": {
-      "card1": "73",
-      "card1_name": "Ace of Wands",
-      "card2": "67",
-      "card2_name": "Four of Wands",
-      "card3": "54",
-      "card3_name": "Five of Swords"
+      "card1": "34",
+      "card1_name": "Page of Cups",
+      "card2": "41",
+      "card2_name": "Six of Coins",
+      "card3": "65",
+      "card3_name": "Two of Wands"
     }
   },
   "major": {
-    "single": "21",
-    "single_name": "The Hermit",
+    "single": "4",
+    "single_name": "Death",
     "spread": {
-      "card1": "14",
-      "card1_name": "The High Priestess",
-      "card2": "3",
-      "card2_name": "The Hanged Man",
-      "card3": "1",
-      "card3_name": "Wheel of Fortune"
+      "card1": "0",
+      "card1_name": "The Fool",
+      "card2": "14",
+      "card2_name": "The High Priestess",
+      "card3": "16",
+      "card3_name": "The Emperor"
     }
   },
-  "last_updated": "2026-12-17T08:00:05.388Z"
+  "last_updated": "2026-12-18T08:00:12.028Z"
 }
