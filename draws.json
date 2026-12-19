@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "57",
-    "single_name": "Eight of Swords",
+    "single": "11",
+    "single_name": "The Magician",
     "spread": {
-      "card1": "34",
-      "card1_name": "Page of Cups",
-      "card2": "41",
-      "card2_name": "Six of Coins",
-      "card3": "65",
-      "card3_name": "Two of Wands"
+      "card1": "3",
+      "card1_name": "The Hanged Man",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "74",
+      "card3_name": "King of Wands"
     }
   },
   "major": {
-    "single": "4",
-    "single_name": "Death",
+    "single": "15",
+    "single_name": "The Empress",
     "spread": {
-      "card1": "0",
-      "card1_name": "The Fool",
-      "card2": "14",
-      "card2_name": "The High Priestess",
+      "card1": "8",
+      "card1_name": "The Star",
+      "card2": "13",
+      "card2_name": "The World",
       "card3": "16",
       "card3_name": "The Emperor"
     }
   },
-  "last_updated": "2026-12-18T08:00:12.028Z"
+  "last_updated": "2026-12-19T08:00:02.437Z"
 }
