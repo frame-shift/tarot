@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "33",
-    "single_name": "Knight of Cups",
+    "single": "48",
+    "single_name": "Page of Coins",
     "spread": {
-      "card1": "20",
-      "card1_name": "Strength",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "50",
-      "card3_name": "Ten of Swords"
+      "card1": "24",
+      "card1_name": "Three of Cups",
+      "card2": "23",
+      "card2_name": "Two of Cups",
+      "card3": "65",
+      "card3_name": "Two of Wands"
     }
   },
   "major": {
-    "single": "9",
-    "single_name": "The Moon",
+    "single": "11",
+    "single_name": "The Magician",
     "spread": {
-      "card1": "16",
-      "card1_name": "The Emperor",
-      "card2": "2",
-      "card2_name": "Justice",
-      "card3": "3",
-      "card3_name": "The Hanged Man"
+      "card1": "1",
+      "card1_name": "Wheel of Fortune",
+      "card2": "0",
+      "card2_name": "The Fool",
+      "card3": "13",
+      "card3_name": "The World"
     }
   },
-  "last_updated": "2026-12-20T08:00:05.133Z"
+  "last_updated": "2026-12-21T08:00:12.637Z"
 }
