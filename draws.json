@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "15",
-    "single_name": "The Empress",
+    "single": "54",
+    "single_name": "Five of Swords",
     "spread": {
-      "card1": "55",
-      "card1_name": "Six of Swords",
-      "card2": "41",
-      "card2_name": "Six of Coins",
-      "card3": "15",
-      "card3_name": "The Empress"
+      "card1": "56",
+      "card1_name": "Seven of Swords",
+      "card2": "64",
+      "card2_name": "Ten of Wands",
+      "card3": "57",
+      "card3_name": "Eight of Swords"
     }
   },
   "major": {
-    "single": "13",
-    "single_name": "The World",
+    "single": "3",
+    "single_name": "The Hanged Man",
     "spread": {
-      "card1": "12",
-      "card1_name": "Judgement",
-      "card2": "10",
-      "card2_name": "The Sun",
-      "card3": "0",
-      "card3_name": "The Fool"
+      "card1": "3",
+      "card1_name": "The Hanged Man",
+      "card2": "18",
+      "card2_name": "The Lovers",
+      "card3": "8",
+      "card3_name": "The Star"
     }
   },
-  "last_updated": "2026-12-23T08:00:07.695Z"
+  "last_updated": "2026-12-24T08:00:06.368Z"
 }
