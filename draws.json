@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "28",
-    "single_name": "Seven of Cups",
+    "single": "77",
+    "single_name": "Queen of Wands",
     "spread": {
-      "card1": "36",
-      "card1_name": "Ten of Coins",
-      "card2": "17",
-      "card2_name": "The Hierophant",
-      "card3": "40",
-      "card3_name": "Five of Coins"
+      "card1": "19",
+      "card1_name": "The Chariot",
+      "card2": "43",
+      "card2_name": "Eight of Coins",
+      "card3": "49",
+      "card3_name": "Queen of Coins"
     }
   },
   "major": {
-    "single": "11",
-    "single_name": "The Magician",
+    "single": "17",
+    "single_name": "The Hierophant",
     "spread": {
-      "card1": "17",
-      "card1_name": "The Hierophant",
-      "card2": "15",
-      "card2_name": "The Empress",
-      "card3": "14",
-      "card3_name": "The High Priestess"
+      "card1": "15",
+      "card1_name": "The Empress",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "6",
+      "card3_name": "The Devil"
     }
   },
-  "last_updated": "2026-12-26T08:00:05.197Z"
+  "last_updated": "2026-12-27T08:00:01.763Z"
 }
