@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "77",
-    "single_name": "Queen of Wands",
+    "single": "57",
+    "single_name": "Eight of Swords",
     "spread": {
-      "card1": "19",
-      "card1_name": "The Chariot",
-      "card2": "43",
-      "card2_name": "Eight of Coins",
-      "card3": "49",
-      "card3_name": "Queen of Coins"
+      "card1": "9",
+      "card1_name": "The Moon",
+      "card2": "3",
+      "card2_name": "The Hanged Man",
+      "card3": "71",
+      "card3_name": "Eight of Wands"
     }
   },
   "major": {
-    "single": "17",
-    "single_name": "The Hierophant",
+    "single": "16",
+    "single_name": "The Emperor",
     "spread": {
-      "card1": "15",
-      "card1_name": "The Empress",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "6",
-      "card3_name": "The Devil"
+      "card1": "17",
+      "card1_name": "The Hierophant",
+      "card2": "3",
+      "card2_name": "The Hanged Man",
+      "card3": "12",
+      "card3_name": "Judgement"
     }
   },
-  "last_updated": "2026-12-27T08:00:01.763Z"
+  "last_updated": "2026-12-28T08:00:06.821Z"
 }
