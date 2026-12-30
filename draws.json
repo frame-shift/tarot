@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "28",
-    "single_name": "Seven of Cups",
+    "single": "34",
+    "single_name": "Page of Cups",
     "spread": {
-      "card1": "17",
-      "card1_name": "The Hierophant",
-      "card2": "62",
-      "card2_name": "Page of Swords",
-      "card3": "34",
-      "card3_name": "Page of Cups"
+      "card1": "72",
+      "card1_name": "Nine of Wands",
+      "card2": "33",
+      "card2_name": "Knight of Cups",
+      "card3": "18",
+      "card3_name": "The Lovers"
     }
   },
   "major": {
-    "single": "14",
-    "single_name": "The High Priestess",
+    "single": "20",
+    "single_name": "Strength",
     "spread": {
-      "card1": "4",
-      "card1_name": "Death",
+      "card1": "13",
+      "card1_name": "The World",
       "card2": "11",
       "card2_name": "The Magician",
-      "card3": "0",
-      "card3_name": "The Fool"
+      "card3": "18",
+      "card3_name": "The Lovers"
     }
   },
-  "last_updated": "2026-12-29T08:00:05.767Z"
+  "last_updated": "2026-12-30T08:00:05.618Z"
 }
