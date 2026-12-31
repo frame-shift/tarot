@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "34",
-    "single_name": "Page of Cups",
+    "single": "37",
+    "single_name": "Two of Coins",
     "spread": {
-      "card1": "72",
-      "card1_name": "Nine of Wands",
-      "card2": "33",
-      "card2_name": "Knight of Cups",
-      "card3": "18",
-      "card3_name": "The Lovers"
+      "card1": "31",
+      "card1_name": "Ace of Cups",
+      "card2": "48",
+      "card2_name": "Page of Coins",
+      "card3": "37",
+      "card3_name": "Two of Coins"
     }
   },
   "major": {
-    "single": "20",
-    "single_name": "Strength",
+    "single": "5",
+    "single_name": "Temperance",
     "spread": {
-      "card1": "13",
-      "card1_name": "The World",
-      "card2": "11",
-      "card2_name": "The Magician",
-      "card3": "18",
-      "card3_name": "The Lovers"
+      "card1": "4",
+      "card1_name": "Death",
+      "card2": "7",
+      "card2_name": "The Tower",
+      "card3": "16",
+      "card3_name": "The Emperor"
     }
   },
-  "last_updated": "2026-12-30T08:00:05.618Z"
+  "last_updated": "2026-12-31T08:00:10.141Z"
 }
