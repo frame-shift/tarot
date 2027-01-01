@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "37",
-    "single_name": "Two of Coins",
+    "single": "10",
+    "single_name": "The Sun",
     "spread": {
-      "card1": "31",
-      "card1_name": "Ace of Cups",
-      "card2": "48",
-      "card2_name": "Page of Coins",
-      "card3": "37",
-      "card3_name": "Two of Coins"
+      "card1": "1",
+      "card1_name": "Wheel of Fortune",
+      "card2": "4",
+      "card2_name": "Death",
+      "card3": "53",
+      "card3_name": "Four of Swords"
     }
   },
   "major": {
-    "single": "5",
-    "single_name": "Temperance",
+    "single": "14",
+    "single_name": "The High Priestess",
     "spread": {
-      "card1": "4",
-      "card1_name": "Death",
-      "card2": "7",
-      "card2_name": "The Tower",
-      "card3": "16",
-      "card3_name": "The Emperor"
+      "card1": "7",
+      "card1_name": "The Tower",
+      "card2": "18",
+      "card2_name": "The Lovers",
+      "card3": "21",
+      "card3_name": "The Hermit"
     }
   },
-  "last_updated": "2026-12-31T08:00:10.141Z"
+  "last_updated": "2027-01-01T08:00:12.659Z"
 }
