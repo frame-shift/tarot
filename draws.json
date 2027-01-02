@@ -1,27 +1,27 @@
 {
   "all": {
-    "single": "10",
-    "single_name": "The Sun",
+    "single": "15",
+    "single_name": "The Empress",
     "spread": {
-      "card1": "1",
-      "card1_name": "Wheel of Fortune",
-      "card2": "4",
-      "card2_name": "Death",
-      "card3": "53",
-      "card3_name": "Four of Swords"
+      "card1": "52",
+      "card1_name": "Three of Swords",
+      "card2": "44",
+      "card2_name": "Nine of Coins",
+      "card3": "77",
+      "card3_name": "Queen of Wands"
     }
   },
   "major": {
-    "single": "14",
-    "single_name": "The High Priestess",
+    "single": "10",
+    "single_name": "The Sun",
     "spread": {
-      "card1": "7",
-      "card1_name": "The Tower",
-      "card2": "18",
-      "card2_name": "The Lovers",
-      "card3": "21",
-      "card3_name": "The Hermit"
+      "card1": "8",
+      "card1_name": "The Star",
+      "card2": "2",
+      "card2_name": "Justice",
+      "card3": "1",
+      "card3_name": "Wheel of Fortune"
     }
   },
-  "last_updated": "2027-01-01T08:00:12.659Z"
+  "last_updated": "2027-01-02T08:00:03.185Z"
 }
